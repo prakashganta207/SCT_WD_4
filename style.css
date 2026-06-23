@@ -1,0 +1,251 @@
+/* --- SCT LIGHT BLUE & WHITE MINIMALIST TODO DESIGN --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+body {
+    background-color: #f4f7fc; /* Soft light blue-grey canvas */
+    color: #2c3e50; /* Deep slate gray text */
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 20px;
+}
+
+.todo-container {
+    background-color: #ffffff;
+    border: 1px solid #dbe3f0;
+    border-radius: 20px;
+    width: 100%;
+    max-width: 550px;
+    padding: 40px 30px;
+    box-shadow: 0 12px 35px rgba(162, 179, 207, 0.2);
+}
+
+.todo-header {
+    margin-bottom: 25px;
+    text-align: center;
+}
+
+.app-tag {
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: #2563eb; /* Corporate Light Blue Accent */
+    background: rgba(37, 99, 235, 0.08);
+    padding: 6px 14px;
+    border-radius: 50px;
+    display: inline-block;
+    margin-bottom: 12px;
+    font-weight: 600;
+}
+
+.todo-header h2 {
+    font-size: 24px;
+    color: #1a2a40;
+    font-weight: 700;
+}
+
+/* Form Fields Optimization Layout */
+.todo-input-area {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+input[type="text"], input[type="datetime-local"] {
+    width: 100%;
+    padding: 12px 16px;
+    background-color: #f8fafc;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    font-size: 15px;
+    color: #1e293b;
+    transition: all 0.2s ease;
+}
+
+input:focus {
+    outline: none;
+    border-color: #2563eb;
+    background-color: #ffffff;
+    box-shadow: 0 0 0 4px rgba(37, 99, 235, 0.1);
+}
+
+.input-row-secondary {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    align-items: flex-end;
+    gap: 15px;
+}
+
+.datetime-wrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    text-align: left;
+}
+
+.datetime-wrapper label {
+    font-size: 11px;
+    font-weight: 700;
+    text-transform: uppercase;
+    color: #64748b;
+    letter-spacing: 0.5px;
+}
+
+/* Primary Form Submission Button Controls */
+.prime-btn {
+    background-color: #2563eb;
+    color: #ffffff;
+    border: none;
+    padding: 13px 24px;
+    font-size: 14px;
+    font-weight: 600;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.15s ease;
+    height: 46px;
+}
+
+.prime-btn:hover { background-color: #1d4ed8; }
+.divider { border: 0; height: 1px; background: #e2e8f0; margin: 30px 0; }
+
+/* Active List Headers Module */
+.section-title-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.section-title-row h3 {
+    font-size: 14px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    color: #475569;
+}
+
+.counter-badge {
+    font-size: 12px;
+    font-weight: 700;
+    color: #2563eb;
+    background-color: #eff6ff;
+    padding: 4px 10px;
+    border-radius: 12px;
+    border: 1px solid #bfdbfe;
+}
+
+/* Dynamic Vertical List Rendering Layout */
+.todo-vertical-list {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    max-height: 350px;
+    overflow-y: auto;
+    padding-right: 4px;
+}
+
+.todo-vertical-list::-webkit-scrollbar { width: 4px; }
+.todo-vertical-list::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 10px; }
+
+/* Individual Item Rows Component Node */
+.todo-item {
+    background-color: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    padding: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    transition: all 0.2s ease;
+}
+
+.todo-item:hover {
+    border-color: #cbd5e1;
+    box-shadow: 0 4px 12px rgba(162, 179, 207, 0.08);
+}
+
+.item-left-wrapper {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    flex: 1;
+}
+
+.todo-checkbox {
+    width: 18px;
+    height: 18px;
+    accent-color: #2563eb;
+    cursor: pointer;
+    margin-top: 3px;
+}
+
+.task-content-block {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    text-align: left;
+}
+
+.task-title-text {
+    font-size: 15px;
+    font-weight: 500;
+    color: #1e293b;
+    word-break: break-word;
+}
+
+.task-datetime-badge {
+    font-size: 12px;
+    color: #64748b;
+}
+
+/* Interactive Modifications Action Buttons */
+.item-actions-wrapper {
+    display: flex;
+    gap: 6px;
+}
+
+.action-btn {
+    border: 1px solid #e2e8f0;
+    background: #ffffff;
+    padding: 6px 12px;
+    font-size: 12px;
+    font-weight: 600;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: all 0.15s ease;
+}
+
+.edit-btn { color: #2563eb; }
+.edit-btn:hover { background-color: #eff6ff; border-color: #bfdbfe; }
+.delete-btn { color: #ef4444; }
+.delete-btn:hover { background-color: #fef2f2; border-color: #fee2e2; }
+
+/* Completed Strikethrough State Layout Mutation Rules */
+.todo-item.state-completed {
+    background-color: #f8fafc;
+    border-color: #e2e8f0;
+}
+
+.todo-item.state-completed .task-title-text {
+    text-decoration: line-through;
+    color: #94a3b8;
+}
+
+.todo-item.state-completed .task-datetime-badge {
+    color: #cbd5e1;
+}
+
+/* Blank/Empty Placeholder Text Styling */
+.empty-placeholder {
+    padding: 30px 0;
+    color: #94a3b8;
+    font-size: 14px;
+    font-style: italic;
+}

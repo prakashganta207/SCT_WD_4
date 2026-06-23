@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SCT Task Manager Suite</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="todo-container">
+        <div class="todo-header">
+            <span class="app-tag">Task 04 // Productivity Core</span>
+            <h2>Task Management Ledger</h2>
+        </div>
+
+        <form id="todoForm" class="todo-input-area">
+            <div class="input-row-primary">
+                <input type="text" id="taskNameInput" placeholder="What task needs processing today?" required autocomplete="off">
+            </div>
+            <div class="input-row-secondary">
+                <div class="datetime-wrapper">
+                    <label for="taskDateTimeInput">Due Date & Time</label>
+                    <input type="datetime-local" id="taskDateTimeInput" required>
+                </div>
+                <button type="submit" class="prime-btn">Log Task</button>
+            </div>
+        </form>
+
+        <hr class="divider">
+
+        <div class="list-section">
+            <div class="section-title-row">
+                <h3>Active Ledger Items</h3>
+                <span id="taskCounterBadge" class="counter-badge">0 Tasks</span>
+            </div>
+            
+            <ul id="todoList" class="todo-vertical-list">
+                </ul>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
